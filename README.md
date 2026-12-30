@@ -5,7 +5,7 @@
 **SQA Lead | Software Quality Assurance Engineer**<br>
 AI-Driven Testing · Test Automation · API Testing · Quality Engineering
 
-I'm an **SQA Lead at 6amTech** in Dhaka, Bangladesh, with 4 years of experience in software quality assurance. I build AI agents that plan, run and report tests, backed by hands-on test automation, API testing and team leadership.
+I'm an **SQA Lead at 6amTech** in Dhaka, Bangladesh, with 5+ years of experience in software quality assurance. I build AI agents that plan, run and report tests, backed by hands-on test automation, API testing and team leadership.
 
 [![Portfolio: shaharier07.github.io](https://img.shields.io/badge/Portfolio-shaharier07.github.io-0B63CE?style=flat-square)](https://shaharier07.github.io)
 [![LinkedIn: shaharier07](https://img.shields.io/badge/LinkedIn-shaharier07-0A66C2?style=flat-square)](https://www.linkedin.com/in/shaharier07)
