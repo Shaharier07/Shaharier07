@@ -2,6 +2,9 @@
 
 # Hi, I'm Md. Munam Shaharier 👋
 
+**SQA Lead | Software Quality Assurance Engineer**<br>
+AI-Driven Testing · Test Automation · API Testing · Quality Engineering
+
 I'm an **SQA Lead at 6amTech** in Dhaka, Bangladesh, with 4 years of experience in software quality assurance. I build AI agents that plan, run and report tests, backed by hands-on test automation, API testing and team leadership.
 
 [![Portfolio: shaharier07.github.io](https://img.shields.io/badge/Portfolio-shaharier07.github.io-0B63CE?style=flat-square)](https://shaharier07.github.io)
@@ -11,24 +14,27 @@ I'm an **SQA Lead at 6amTech** in Dhaka, Bangladesh, with 4 years of experience 
 
 ## Featured projects
 
-### 🤖 [QA-agent-skills](https://github.com/Shaharier07/QA-agent-skills)
+### 🤖 [AI-Powered QA Ecosystem](https://github.com/Shaharier07/QA-agent-skills)
 
-A testing team made of AI agents for Claude Code: 33 agents and 26 reusable skills, from requirement analysis to release readiness. A coordinator picks only the agents a task needs, and nothing counts as a pass or a confirmed bug without evidence.
+A testing team made of AI agents for Claude Code: 33 agents and 26 reusable skills, from requirement analysis to release readiness. A coordinator picks only the agents a task needs, and nothing counts as a pass or a confirmed bug without evidence. [See how the agents work together](https://shaharier07.github.io/projects/ai-powered-qa-ecosystem).
 
-### ⚙️ [Automation-Framework](https://github.com/Shaharier07/Automation-Framework)
+### 🛒 [6amMart, Multi-Vendor Marketplace](https://shaharier07.github.io/projects/6ammart)
 
-One TypeScript framework for web, mobile and API tests, built on Playwright, Appium, Karate and Cucumber, with Allure reports. The framework is public; application test scenarios are not published yet.
+A 6amTech product that supports many kinds of business and their delivery services from one platform. My testing covers twelve areas, from the admin and vendor panels to orders, payments, delivery and role-based access. [Follow an order through the marketplace](https://shaharier07.github.io/projects/6ammart), or visit the [product page](https://6ammart.app/).
+
+### ⚙️ [Playwright Automation Framework](https://github.com/Shaharier07/Automation-Framework)
+
+One TypeScript framework for web, mobile and API tests, built on Playwright, Appium, Karate and Cucumber, with Allure reports. The framework is public; application test scenarios are not published yet. [See the way from test case to report](https://shaharier07.github.io/projects/playwright-automation-framework).
 
 ### 🌐 [Portfolio website](https://github.com/Shaharier07/Shaharier07.github.io)
 
-My website, built with React and TypeScript, with its own Playwright test suite. See it live at [shaharier07.github.io](https://shaharier07.github.io).
+My website, where every section is an interactive drawing: a network of the AI agents, a map of the 6amMart marketplace, a star map of my skills. It is built with React and TypeScript for phones, tablets and desktops, and its Playwright tests have been run in Chromium, Firefox and WebKit. See it live at [shaharier07.github.io](https://shaharier07.github.io).
 
-## Products I have tested at 6amTech
+## More products I have tested at 6amTech
 
-- [StackFood](https://stackfood.app/): food delivery system
-- [6amMart](https://6ammart.app/): multi-vendor marketplace
+- [Client customization](https://shaharier07.github.io/projects/client-customization): customized versions of 6amMart, [Demandium](https://demandium.app/) and [6Valley](https://6valley.app/), checked against what each client asked for
 - [6POS](https://6amtech.com/6pos/): point of sale system
-- Customized versions of 6amMart, [Demandium](https://demandium.app/) and [6Valley](https://6valley.app/), checked against client requirements
+- [StackFood](https://stackfood.app/): food delivery system
 
 ## More testing work
 
@@ -54,7 +60,6 @@ My website, built with React and TypeScript, with its own Playwright test suite.
 ![Cucumber BDD](https://img.shields.io/badge/Cucumber%20BDD-1F2937?style=flat-square)
 ![Allure](https://img.shields.io/badge/Allure-1F2937?style=flat-square)
 ![TypeScript](https://img.shields.io/badge/TypeScript-1F2937?style=flat-square)
-![JavaScript](https://img.shields.io/badge/JavaScript-1F2937?style=flat-square)
 
 **API and performance**<br>
 ![Postman](https://img.shields.io/badge/Postman-1F2937?style=flat-square)
